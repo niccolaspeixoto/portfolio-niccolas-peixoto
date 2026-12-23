@@ -53,7 +53,9 @@ npm run lint     # oxlint
 
 ## Projetos em destaque
 
+- [F.A Automóveis](https://www.faautomoveis.com.br/) — site com estoque e sistema de gestão
 - [Thalita Kuesteis Studio](https://thalitakuesteis.com.br/) — site institucional com agendamento
+- [Resenha Gastrobar](https://resenhagastrobar.com.br/) — landing page
 - [Arena Pro Beach](https://arenaprobeach.com/) — site institucional
 
 ---

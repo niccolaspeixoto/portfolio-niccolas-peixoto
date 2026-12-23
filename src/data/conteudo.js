@@ -242,9 +242,8 @@ export const porQueSistema = {
 };
 
 /* --- Sistema sob medida: onde ajuda, como ajuda --------------------------
-   Assim como a seção Por que sistema acima, não existe ainda um case
-   completo (problema/solução/resultado) de sistema com número real de
-   cliente — só de site. Em vez de forçar uma prova que não existe, esta
+   Assim como a seção Por que sistema acima, não existe ainda um case de
+   sistema com número real de cliente. Em vez de forçar uma prova que não existe, esta
    seção argumenta a partir da ferramenta em si: onde ela entra no dia a
    dia e o que cada parte faz. O "por que escolher" já mora na seção
    Diferenciais — aqui é só o "onde" e o "como". */
@@ -290,6 +289,24 @@ export const projetos = {
   rotulosCase: { problema: 'O problema', solucao: 'O que foi construído', resultado: 'O que mudou' },
   itens: [
     {
+      cliente: 'F.A Automóveis',
+      nicho: 'Loja de veículos',
+      tipo: 'Site com estoque + sistema de gestão',
+      imagem: '/projetos/fa-automoveis.jpg',
+      url: 'https://www.faautomoveis.com.br/',
+      status: 'No ar',
+      tamanho: 'alto',
+      caso: {
+        problema:
+          'A loja precisava mostrar os carros disponíveis na internet e acompanhar estoque e faturamento no mesmo lugar.',
+        solucao:
+          'Site com os carros em destaque, busca com filtros, ficha de cada veículo e contato pelo WhatsApp, junto de um sistema para publicar os carros na página principal e ver estoque e faturamento.',
+        resultado:
+          'A loja coloca os próprios carros no site e acompanha estoque e faturamento pelo sistema.',
+        depoimento: null,
+      },
+    },
+    {
       cliente: 'Thalita Kuesteis Studio',
       nicho: 'Estúdio de beleza',
       tipo: 'Site institucional + agendamento',
@@ -304,6 +321,24 @@ export const projetos = {
           'Site com serviços, faixas de preço, galeria de trabalhos e agendamento que abre o WhatsApp com a mensagem já escrita.',
         resultado:
           'A cliente chega à conversa sabendo o serviço que quer e a faixa de preço, e o estúdio recebe pedido de horário em vez de pergunta inicial.',
+        depoimento: null,
+      },
+    },
+    {
+      cliente: 'Resenha Gastrobar',
+      nicho: 'Gastrobar',
+      tipo: 'Landing page',
+      imagem: '/projetos/resenha-gastrobar.jpg',
+      url: 'https://resenhagastrobar.com.br/',
+      status: 'No ar',
+      tamanho: 'medio',
+      caso: {
+        problema:
+          'O bar precisava reunir num só endereço a agenda, o cardápio, o caminho até a casa e os pedidos de aniversário.',
+        solucao:
+          'Landing page com a programação do dia, cardápio, pedido pelo iFood, formulário de aniversário que abre o WhatsApp e mapa para chegar.',
+        resultado:
+          'Quem procura o bar vê a programação, o cardápio e o endereço na mesma página, e manda o pedido de aniversário já com os detalhes.',
         depoimento: null,
       },
     },
