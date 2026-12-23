@@ -57,6 +57,8 @@ export default function TituloLinhas({
           >
             {linha.texto}
           </motion.span>
+          {/* Espaço para buscadores e leitores de tela não grudarem as linhas. */}
+          {' '}
         </span>
       ))}
     </Envoltorio>
